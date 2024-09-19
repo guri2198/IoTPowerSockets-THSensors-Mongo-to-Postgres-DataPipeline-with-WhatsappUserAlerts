@@ -1,0 +1,43 @@
+version: '3'
+services:
+  app:
+    build: .
+    container_name: python_app
+    volumes:
+      - .:/pipeline
+    depends_on:
+      - mongo
+      - postgres
+    environment:
+      - MONGO_URI=mongodb://mongo:27017/mydb
+      - POSTGRES_HOST=postgres
+      - POSTGRES_DB=mydb
+      - POSTGRES_USER=myuser
+      - POSTGRES_PASSWORD=mypassword
+    ports:
+      - "8000:8000"  # Example for exposing your Python app if needed
+
+  mongo:
+    image: mongo:latest
+    container_name: mongo
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo_data:/data/db
+
+  postgres:
+    image: postgres:latest
+    container_name: postgres
+    environment:
+      POSTGRES_USER: myuser
+      POSTGRES_PASSWORD: mypassword
+      POSTGRES_DB: mydb
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+volumes:
+  mongo_data:
+  postgres_data:
+
