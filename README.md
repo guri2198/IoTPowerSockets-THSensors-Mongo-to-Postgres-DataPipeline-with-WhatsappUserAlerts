@@ -1,6 +1,3 @@
-# Creating a README.md file with the provided content for the user to copy and paste easily.
-
-readme_content = """
 # Energy Power Plugs and Temperature Sensors Data Migration
 
 ## Overview
@@ -27,6 +24,10 @@ This repository contains a solution for migrating data from MongoDB documents, s
 - **Scalability:** Designed to handle large volumes of data with ease.
 - **Error Handling:** Built-in error handling and logging for troubleshooting.
 - **WhatsApp Notifications:** Send notifications based on data conditions.
+  
+## Data Flow Architecture
+![Screenshot from 2024-10-29 13-44-07](https://github.com/user-attachments/assets/365f208f-6656-4bdf-8856-2522eea7b9e3)
+
 
 ## Prerequisites
 
@@ -51,3 +52,7 @@ Before you begin, ensure you have the following installed:
    ```bash
    tar -xzf nifi-<version>-bin.tar.gz
    cd nifi-<version>
+
+### Instructions for Use
+![Screenshot from 2024-10-29 11-44-30](https://github.com/user-attachments/assets/b6e2c2e2-5cd2-494a-868c-3a21db07d95f)
+
