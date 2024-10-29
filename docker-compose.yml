@@ -1,43 +1,32 @@
-version: '3'
+version: '3.8'
+
 services:
-  app:
-    build: .
-    container_name: python_app
-    volumes:
-      - .:/pipeline
-    depends_on:
-      - mongo
-      - postgres
-    environment:
-      - MONGO_URI=mongodb://mongo:27017/mydb
-      - POSTGRES_HOST=postgres
-      - POSTGRES_DB=mydb
-      - POSTGRES_USER=myuser
-      - POSTGRES_PASSWORD=mypassword
-    ports:
-      - "8000:8000"  # Example for exposing your Python app if needed
-
-  mongo:
-    image: mongo:latest
-    container_name: mongo
-    ports:
-      - "27017:27017"
-    volumes:
-      - mongo_data:/data/db
-
   postgres:
-    image: postgres:latest
-    container_name: postgres
+    image: postgres:15
+    container_name: postgres_db
     environment:
-      POSTGRES_USER: myuser
-      POSTGRES_PASSWORD: mypassword
-      POSTGRES_DB: mydb
+      POSTGRES_USER: nifi_user
+      POSTGRES_PASSWORD: nifi_password
+      POSTGRES_DB: nifi_db
     ports:
       - "5432:5432"
     volumes:
       - postgres_data:/var/lib/postgresql/data
 
+  nifi:
+    image: apache/nifi:latest
+    container_name: nifi
+    ports:
+      - "8080:8080"
+    environment:
+      NIFI_WEB_HTTP_PORT: 8080
+      NIFI_JVM_HEAP_INIT: 2g        # Initial Java Heap Size (e.g., 2 GB)
+      NIFI_JVM_HEAP_MAX: 4g         # Maximum Java Heap Size (e.g., 4 GB)
+    depends_on:
+      - postgres
+    volumes:
+      - ./mongo-java-driver-3.12.14.jar:/opt/nifi/nifi-current/lib/mongo-java-driver-3.12.14.jar
+
 volumes:
-  mongo_data:
   postgres_data:
 
