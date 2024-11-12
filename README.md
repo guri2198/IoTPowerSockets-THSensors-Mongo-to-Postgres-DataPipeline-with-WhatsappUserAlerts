@@ -26,8 +26,9 @@ This repository contains a solution for migrating data from MongoDB documents, s
 - **WhatsApp Notifications:** Send notifications based on data conditions.
   
 ## Data Flow Architecture
-![Screenshot from 2024-10-29 13-46-48](https://github.com/user-attachments/assets/50854399-f19a-4059-8388-2fe5c8c4ae96)
-![Screenshot from 2024-10-29 13-47-36](https://github.com/user-attachments/assets/52689042-66e4-403c-a2b9-b4b60c4fed8c)
+
+![flow(1)](https://github.com/user-attachments/assets/919bf5b2-ce31-4c77-8ec7-d613216ac5a8)
+
 
 
 
