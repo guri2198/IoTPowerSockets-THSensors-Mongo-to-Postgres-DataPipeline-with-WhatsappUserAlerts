@@ -29,6 +29,10 @@ This repository contains a solution for migrating data from MongoDB documents, s
 
 ![flow(1)](https://github.com/user-attachments/assets/919bf5b2-ce31-4c77-8ec7-d613216ac5a8)
 
+## Realtime Architecture
+![image](https://github.com/user-attachments/assets/e9f56895-418b-4385-86b4-acc74dbdc248)
+
+
 
 
 
