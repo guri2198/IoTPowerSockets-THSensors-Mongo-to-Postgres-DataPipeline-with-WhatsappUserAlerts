@@ -24,6 +24,10 @@ This repository contains a solution for migrating data from MongoDB documents, s
 - **Scalability:** Designed to handle large volumes of data with ease.
 - **Error Handling:** Built-in error handling and logging for troubleshooting.
 - **WhatsApp Notifications:** Send notifications based on data conditions.
+
+## Problem statement
+![Copy of Learning Journey Template-ILGC 3](https://github.com/user-attachments/assets/d1f89dcf-afaf-4fc0-bbc0-246a128d0f8b)
+
   
 ## Data Flow Architecture
 
@@ -31,9 +35,6 @@ This repository contains a solution for migrating data from MongoDB documents, s
 
 ## Realtime Architecture
 ![image](https://github.com/user-attachments/assets/e9f56895-418b-4385-86b4-acc74dbdc248)
-
-## Problem statment
-![Copy of Learning Journey Template-ILGC 3](https://github.com/user-attachments/assets/9ccf11d1-c045-4655-8b8d-4c17b81c822e)
 
 
 
