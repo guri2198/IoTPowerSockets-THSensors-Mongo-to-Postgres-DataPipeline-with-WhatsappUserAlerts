@@ -32,6 +32,8 @@ This repository contains a solution for migrating data from MongoDB documents, s
 ## Realtime Architecture
 ![image](https://github.com/user-attachments/assets/e9f56895-418b-4385-86b4-acc74dbdc248)
 
+## Problem statment
+![Copy of Learning Journey Template-ILGC 3](https://github.com/user-attachments/assets/9ccf11d1-c045-4655-8b8d-4c17b81c822e)
 
 
 
